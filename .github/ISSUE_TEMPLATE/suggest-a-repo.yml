@@ -1,0 +1,31 @@
+name: Suggest a repo
+description: Suggest a GitHub repo to add to the list
+title: "[Suggestion] "
+labels: ["suggestion"]
+body:
+  - type: input
+    id: url
+    attributes:
+      label: Repo URL
+      placeholder: https://github.com/owner/repo
+    validations:
+      required: true
+  - type: input
+    id: section
+    attributes:
+      label: Which section does it belong in?
+      placeholder: e.g. 14. More AI agents and coding agents
+  - type: dropdown
+    id: rating
+    attributes:
+      label: Suggested rating
+      options:
+        - ★★★ Must try
+        - ★★ Worth trying
+        - ★ If relevant
+  - type: textarea
+    id: why
+    attributes:
+      label: What is it and why is it useful?
+    validations:
+      required: true

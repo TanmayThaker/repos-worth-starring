@@ -4,6 +4,14 @@
   <img src="images/image.png" alt="Repos Worth Starring" width="100%">
 </p>
 
+<p align="center">
+  <a href="https://github.com/TanmayThaker/repos-worth-starring/stargazers"><img src="https://img.shields.io/github/stars/TanmayThaker/repos-worth-starring?style=social" alt="Star this repo"></a>
+  <a href="https://github.com/TanmayThaker/repos-worth-starring/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg" alt="PRs welcome"></a>
+  <a href="https://github.com/TanmayThaker/repos-worth-starring/releases"><img src="https://img.shields.io/github/v/release/TanmayThaker/repos-worth-starring" alt="Latest release"></a>
+</p>
+
+<p align="center"><b>If this list helps you, please give it a ⭐ so others can find it.</b></p>
+
 December 10, 2026 · @Tanmay Thaker
 A hand-picked set of GitHub repos that actually make a difference when you use them!!
 **Before you start, 3 terms:**
@@ -43,6 +51,7 @@ A hand-picked set of GitHub repos that actually make a difference when you use t
 - [21. Developer frameworks and learning](#21-developer-frameworks-and-learning)
 - [22. Viewer submissions and community projects](#22-viewer-submissions-and-community-projects)
 - [Top 10 to try first](#top-10-to-try-first)
+- [Contributing](#contributing)
 
 ## 1. Cancel your subscriptions: free alternatives to paid apps
 | Repo | Tanmay's rating | Replaces | What it is | Why it's useful to you |
@@ -401,3 +410,12 @@ If you only try a handful, start here:
 8. **Humanizer**: AI writing that doesn't sound like AI
 9. **Open Notebook**: free NotebookLM
 10. **Microsoft AI for Beginners**: learn AI from zero
+
+## Contributing
+Know a repo that deserves a spot? Suggestions are welcome.
+
+- [Suggest a repo](https://github.com/TanmayThaker/repos-worth-starring/issues/new?template=suggest-a-repo.yml) using the issue form, or open a pull request.
+- Add a row to the right section's table, with a rating (★★★ / ★★ / ★), what it replaces or does, and why it's useful.
+- Keep descriptions short and in plain language. Only add repos that are open source and actively maintained.
+
+If you found this list useful, give it a star and share it with someone who'd like it.
