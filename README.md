@@ -1,8 +1,20 @@
+# Repos Worth Starring
+
 <p align="center">
   <img src="images/image.png" alt="Repos Worth Starring" width="100%">
 </p>
 
-# Repos Worth Starring
+December 10, 2026 · @Tanmay Thaker
+A hand-picked set of GitHub repos that actually make a difference when you use them!!
+**Before you start, 3 terms:**
+- **Open source**: the code is free to use and change.
+- **Self-hosted**: you run it on your own computer or a cheap server instead of paying a company. Many of these also offer a paid hosted version if you don't want to set anything up.
+- **Skill / plugin**: an add-on that teaches Claude or ChatGPT a new way of working. Usually you just download it and add it to your AI app.
+**Easiest way to try any of these:** check the repo page for a "Download" or "Releases" link (many have normal apps). If not, paste the GitHub link into Claude and ask it to set it up for you step by step.
+Tanmay's rating **column:** 
+★★★ Must try: can genuinely put you ahead 
+★★ Worth trying: clear payoff for most people 
+★ If relevant: useful for a specific need.
 
 ## Table of Contents
 
@@ -30,18 +42,6 @@
 - [22. Viewer submissions and community projects](#22-viewer-submissions-and-community-projects)
 - [Top 10 to try first](#top-10-to-try-first)
 
-
-December 10, 2026 · @Tanmay Thaker
-A hand-picked set of GitHub repos that actually make a difference when you use them!!
-**Before you start, 3 terms:**
-- **Open source**: the code is free to use and change.
-- **Self-hosted**: you run it on your own computer or a cheap server instead of paying a company. Many of these also offer a paid hosted version if you don't want to set anything up.
-- **Skill / plugin**: an add-on that teaches Claude or ChatGPT a new way of working. Usually you just download it and add it to your AI app.
-**Easiest way to try any of these:** check the repo page for a "Download" or "Releases" link (many have normal apps). If not, paste the GitHub link into Claude and ask it to set it up for you step by step.
-Tanmay's rating **column:** 
-★★★ Must try: can genuinely put you ahead 
-★★ Worth trying: clear payoff for most people 
-★ If relevant: useful for a specific need.
 ## 1. Cancel your subscriptions: free alternatives to paid apps
 | Repo | Tanmay's rating | Replaces | What it is | Why it's useful to you |
 | --- | --- | --- | --- | --- |
