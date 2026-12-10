@@ -1,4 +1,35 @@
+<p align="center">
+  <img src="images/image.png" alt="Repos Worth Starring" width="100%">
+</p>
+
 # Repos Worth Starring
+
+## Table of Contents
+
+- [1. Cancel your subscriptions: free alternatives to paid apps](#1-cancel-your-subscriptions-free-alternatives-to-paid-apps)
+- [2. Grow a business](#2-grow-a-business)
+- [3. Create content and video](#3-create-content-and-video)
+- [4. Make your AI assistant smarter](#4-make-your-ai-assistant-smarter)
+- [5. Money and investing research](#5-money-and-investing-research)
+- [6. Privacy, safety and personal life](#6-privacy-safety-and-personal-life)
+- [7. Learn something new (free courses)](#7-learn-something-new-free-courses)
+- [8. For builders: AI agents, skills and coding tools](#8-for-builders-ai-agents-skills-and-coding-tools)
+- [9. More free apps and everyday tools](#9-more-free-apps-and-everyday-tools)
+- [10. More for business and marketing](#10-more-for-business-and-marketing)
+- [11. More video, voice and design](#11-more-video-voice-and-design)
+- [12. More finance and forecasting](#12-more-finance-and-forecasting)
+- [13. Research, people-search and world monitoring](#13-research-people-search-and-world-monitoring)
+- [14. More AI agents and coding agents](#14-more-ai-agents-and-coding-agents)
+- [15. Skill and plugin collections](#15-skill-and-plugin-collections)
+- [16. Token savers, model routing and codebase maps](#16-token-savers-model-routing-and-codebase-maps)
+- [17. Memory, documents and knowledge bases](#17-memory-documents-and-knowledge-bases)
+- [18. Browser automation and scraping](#18-browser-automation-and-scraping)
+- [19. Security, sandboxes and reverse engineering](#19-security-sandboxes-and-reverse-engineering)
+- [20. Local AI, models and science](#20-local-ai-models-and-science)
+- [21. Developer frameworks and learning](#21-developer-frameworks-and-learning)
+- [22. Viewer submissions and community projects](#22-viewer-submissions-and-community-projects)
+- [Top 10 to try first](#top-10-to-try-first)
+
 
 December 10, 2026 · @Tanmay Thaker
 A hand-picked set of GitHub repos that actually make a difference when you use them!!
